@@ -1,0 +1,113 @@
+{
+  "engine": "CP-SAT",
+  "status": "unique",
+  "solutions": [
+    {
+      "killer": "Felicity",
+      "positions": {
+        "Aaliyah": [
+          3,
+          8
+        ],
+        "Bastian": [
+          1,
+          4
+        ],
+        "Carly": [
+          2,
+          1
+        ],
+        "Dave": [
+          4,
+          2
+        ],
+        "Eli": [
+          7,
+          3
+        ],
+        "Felicity": [
+          9,
+          7
+        ],
+        "Gabuiella": [
+          6,
+          5
+        ],
+        "Hartley": [
+          5,
+          9
+        ],
+        "Vernon": [
+          8,
+          6
+        ]
+      },
+      "clue_checks": [
+        {
+          "line": 1,
+          "clue": "next_to_any(Aaliyah,shelf)",
+          "satisfied": true
+        },
+        {
+          "line": 2,
+          "clue": "eq(count(p,people,next_to_any(p,shelf)),1)",
+          "satisfied": true
+        },
+        {
+          "line": 3,
+          "clue": "in_room(Bastian,LivingRoom)",
+          "satisfied": true
+        },
+        {
+          "line": 4,
+          "clue": "same_room(Bastian,Hartley)",
+          "satisfied": true
+        },
+        {
+          "line": 5,
+          "clue": "exists(w,women,and_(ne(w,Bastian),ne(w,Hartley),same_room(Bastian,w)))",
+          "satisfied": true
+        },
+        {
+          "line": 6,
+          "clue": "exists(m,men,and_(alone_with(Carly,m),on_any(Carly,chair),on_any(m,chair)))",
+          "satisfied": true
+        },
+        {
+          "line": 7,
+          "clue": "in_row(Dave,4)",
+          "satisfied": true
+        },
+        {
+          "line": 8,
+          "clue": "in_column(Eli,3)",
+          "satisfied": true
+        },
+        {
+          "line": 9,
+          "clue": "next_to_any(Felicity,plant)",
+          "satisfied": true
+        },
+        {
+          "line": 10,
+          "clue": "alone(Gabuiella)",
+          "satisfied": true
+        },
+        {
+          "line": 11,
+          "clue": "exists(w,women,offset(w,Hartley,-2,-1))",
+          "satisfied": true
+        },
+        {
+          "line": 12,
+          "clue": "alone_with(Vernon,Killer)",
+          "satisfied": true
+        }
+      ]
+    }
+  ],
+  "clue_count": 12,
+  "nodes": 0,
+  "elapsed": 0.109,
+  "message": "Exactly one complete solution exists, including the killer identity."
+}

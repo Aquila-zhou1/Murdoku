@@ -1,0 +1,548 @@
+{
+  "rows": 9,
+  "cols": 9,
+  "people": [
+    "Aaliyah",
+    "Bastian",
+    "Carly",
+    "Dave",
+    "Eli",
+    "Felicity",
+    "Gabuiella",
+    "Hartley",
+    "Vernon"
+  ],
+  "victim": "Vernon",
+  "cells": [
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "Bathroom"
+    },
+    {
+      "room": "Bathroom"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "DiningRoom"
+    },
+    {
+      "room": "Bathroom"
+    },
+    {
+      "room": "Bathroom"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "Kitchen"
+    },
+    {
+      "room": "Kitchen"
+    },
+    {
+      "room": "Kitchen"
+    },
+    {
+      "room": "Kitchen"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "LivingRoom"
+    },
+    {
+      "room": "Kitchen"
+    },
+    {
+      "room": "Kitchen"
+    },
+    {
+      "room": "Kitchen"
+    },
+    {
+      "room": "Kitchen"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "Study"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "GuestRoom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    }
+  ],
+  "objects": [
+    {
+      "id": "chair_1",
+      "kind": "chair",
+      "cells": [
+        9
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "chair_2",
+      "kind": "chair",
+      "cells": [
+        18
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "chair_3",
+      "kind": "chair",
+      "cells": [
+        28
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "chair_4",
+      "kind": "chair",
+      "cells": [
+        20
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "table_5",
+      "kind": "table",
+      "cells": [
+        10,
+        19
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "shelf_6",
+      "kind": "shelf",
+      "cells": [
+        1
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "plant_7",
+      "kind": "plant",
+      "cells": [
+        2
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "plant_8",
+      "kind": "plant",
+      "cells": [
+        36
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "chair_9",
+      "kind": "chair",
+      "cells": [
+        3
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "table_10",
+      "kind": "table",
+      "cells": [
+        4,
+        5
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "chair_11",
+      "kind": "chair",
+      "cells": [
+        14
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "tv_12",
+      "kind": "tv",
+      "cells": [
+        6
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "plant_13",
+      "kind": "plant",
+      "cells": [
+        22
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "shelf_14",
+      "kind": "shelf",
+      "cells": [
+        26
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "chair_15",
+      "kind": "chair",
+      "cells": [
+        30
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "chair_16",
+      "kind": "chair",
+      "cells": [
+        31
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "chair_17",
+      "kind": "chair",
+      "cells": [
+        32
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "table_18",
+      "kind": "table",
+      "cells": [
+        40
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "shelf_19",
+      "kind": "shelf",
+      "cells": [
+        42
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "shelf_20",
+      "kind": "shelf",
+      "cells": [
+        51
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "chair_21",
+      "kind": "chair",
+      "cells": [
+        58
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "table_22",
+      "kind": "table",
+      "cells": [
+        45,
+        46,
+        47
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "bed_23",
+      "kind": "bed",
+      "cells": [
+        63,
+        64
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "plant_24",
+      "kind": "plant",
+      "cells": [
+        72
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "chair_25",
+      "kind": "chair",
+      "cells": [
+        73
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "chair_26",
+      "kind": "chair",
+      "cells": [
+        67
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "shelf_27",
+      "kind": "shelf",
+      "cells": [
+        76
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "plant_28",
+      "kind": "plant",
+      "cells": [
+        79
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "bed_29",
+      "kind": "bed",
+      "cells": [
+        62,
+        71
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "shelf_30",
+      "kind": "shelf",
+      "cells": [
+        80
+      ],
+      "occupiable": false
+    }
+  ],
+  "person_meta": {
+    "Aaliyah": {
+      "gender": "female",
+      "tags": []
+    },
+    "Bastian": {
+      "gender": "male",
+      "tags": []
+    },
+    "Carly": {
+      "gender": "female",
+      "tags": []
+    },
+    "Dave": {
+      "gender": "male",
+      "tags": []
+    },
+    "Eli": {
+      "gender": "male",
+      "tags": []
+    },
+    "Felicity": {
+      "gender": "female",
+      "tags": []
+    },
+    "Gabuiella": {
+      "gender": "female",
+      "tags": []
+    },
+    "Hartley": {
+      "gender": "male",
+      "tags": []
+    },
+    "Vernon": {
+      "gender": "male",
+      "tags": []
+    }
+  },
+  "clues": "next_to_any(Aaliyah,shelf)\neq(count(p,people,next_to_any(p,shelf)),1)\nin_room(Bastian,LivingRoom)\nsame_room(Bastian,Hartley)\nexists(w,women,and_(ne(w,Bastian),ne(w,Hartley),same_room(Bastian,w)))\nexists(m,men,and_(alone_with(Carly,m),on_any(Carly,chair),on_any(m,chair)))\nin_row(Dave,4)\nin_column(Eli,3)\nnext_to_any(Felicity,plant)\nalone(Gabuiella)\nexists(w,women,offset(w,Hartley,-2,-1))\nalone_with(Vernon,Killer)"
+}

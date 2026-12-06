@@ -1,0 +1,122 @@
+{
+  "rows": 4,
+  "cols": 4,
+  "people": [
+    "Alice",
+    "Bob",
+    "Carol",
+    "Dan"
+  ],
+  "victim": "Dan",
+  "cells": [
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "study"
+    },
+    {
+      "room": "study"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "bedroom"
+    },
+    {
+      "room": "study"
+    },
+    {
+      "room": "study"
+    },
+    {
+      "room": "lounge"
+    },
+    {
+      "room": "lounge"
+    },
+    {
+      "room": "lounge"
+    },
+    {
+      "room": "lounge"
+    },
+    {
+      "room": "lounge"
+    },
+    {
+      "room": "lounge"
+    },
+    {
+      "room": "lounge"
+    },
+    {
+      "room": "lounge"
+    }
+  ],
+  "objects": [
+    {
+      "id": "bed1",
+      "kind": "bed",
+      "cells": [
+        0,
+        1
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "plant1",
+      "kind": "plant",
+      "cells": [
+        4
+      ],
+      "occupiable": false
+    },
+    {
+      "id": "chair1",
+      "kind": "chair",
+      "cells": [
+        6
+      ],
+      "occupiable": true
+    },
+    {
+      "id": "tv1",
+      "kind": "tv",
+      "cells": [
+        15
+      ],
+      "occupiable": false
+    }
+  ],
+  "walls": [],
+  "rules": {
+    "one_per_row": true,
+    "one_per_col": true,
+    "murder_rule": true
+  },
+  "clues": "# Find the person alone with Dan.\non(Alice, bed1)\nnext_to(Alice, plant1)\non(Bob, chair1)\nat(Carol, 3, 4)\nsouth_of(Dan, Carol)\nnot(next_to(Dan, tv1))\neq(count(p, people, on_any(p, chair)), 1)",
+  "person_meta": {
+    "Carol": {
+      "tags": [],
+      "gender": "female"
+    },
+    "Dan": {
+      "tags": [],
+      "gender": "male"
+    },
+    "Bob": {
+      "tags": [],
+      "gender": "male"
+    },
+    "Alice": {
+      "tags": [],
+      "gender": "female"
+    }
+  },
+  "natural_clues": "Alice was on a bed and beside a plant.\nBob was sitting in a chair.\nCarol was at row 3, column 4.\nDan was south of Carol and not beside a television.\nExactly one person was sitting in a chair."
+}
