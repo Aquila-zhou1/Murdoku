@@ -1,6 +1,6 @@
 # Murdoku Solver
 
-![](.\img\Preview.png)
+![](./img/Preview.png)
 
 An web app for solving all the [Murdoku puzzles](https://murdoku.com/book), taking natural-language constraints as input and generating the answers automatically. It combines an editable scene, a compositional formal clue language, and optional LLM translation. Python 3.10+ with Google OR-Tools CP-SAT. Install dependencies with `python -m pip install -r requirements.txt`.
 
